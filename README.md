@@ -1,2 +1,1 @@
-# AI-Model-Risk-Audit-Credit-Scoring-Model-Validation-Using-Machine-Learning-Python-and-SQL
-Audit of a machine learning credit scoring model built in Python and SQL. Runs SQL data quality checks, trains a logistic regression model (AUC), tests fairness across age and gender using the four-fifths rule, explains decisions with SHAP, checks stability across 10 splits, and documents risk-rated findings and AI/model control gaps.
+
