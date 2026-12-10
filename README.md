@@ -160,8 +160,5 @@ Then run all cells (**Kernel → Restart & Run All**). An internet connection is
 5. IBM AI Fairness 360, credit scoring tutorial (conceptual reference for fairness testing on German Credit data). https://github.com/Trusted-AI/AIF360
 6. Pedregosa, F. et al. (2011). *Scikit-learn: Machine Learning in Python*. Journal of Machine Learning Research, 12, 2825–2830.
 
-## Acknowledgements
-Starter code was developed with help from an AI assistant (Claude). Running the analysis, the age cut-off sensitivity test, interpretation of results, risk ratings and written findings are my own work.
-
 ---
 
