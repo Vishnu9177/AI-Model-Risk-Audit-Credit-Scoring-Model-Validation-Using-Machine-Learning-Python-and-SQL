@@ -165,4 +165,3 @@ Starter code was developed with help from an AI assistant (Claude). Running the 
 
 ---
 
-**Author:** [Your Name] · [LinkedIn URL] · [Email]
