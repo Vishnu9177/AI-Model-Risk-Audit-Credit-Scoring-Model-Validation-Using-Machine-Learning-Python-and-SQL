@@ -1,7 +1,7 @@
 
 # AI Model Risk Audit: Credit Scoring Model Validation
 
-An audit of a machine learning credit scoring model, built in Python and SQL. The project trains a loan approval model and then reviews it the way a risk team would before the model is used: checking data quality, performance, fairness, explainability and stability, and documenting risk-rated findings.
+An audit of a machine learning credit scoring model, built in Python and SQL. The project trains a loan approval model and then reviews it the way a risk team would before the model is used: checking data quality, performance, fairness, explainability and stability, and documenting risk-rated findings..
 
 ---
 
